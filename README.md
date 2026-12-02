@@ -20,8 +20,7 @@ If you want to change the theme:
 
 To publish an existing release that did not trigger the workflow, open GitHub's
 **Actions > Publish to NPM > Run workflow**, select `main`, and enter the release
-tag (for example, `3.0.0`). The manual trigger must first be merged into `main`.
-Both jobs check out that tag. The token must have permission to publish the
+tag (for example, `3.0.0`). The token must have permission to publish the
 package, and the package version must not already exist on npm.
 
 ### Credits
