@@ -14,9 +14,14 @@ If you want to change the theme:
 
 * make changes to the repo, including bumping the version
 * push changes to main
-* publish the theme to npm
+* publish a GitHub release with a tag pointing to the version commit
 * submit a support ticket with nodebb telling them the theme version we want to upgrade to
 * wait a few days
+
+To publish an existing release that did not trigger the workflow, open GitHub's
+**Actions > Publish to NPM > Run workflow**, select `main`, and enter the release
+tag (for example, `3.0.0`). The token must have permission to publish the
+package, and the package version must not already exist on npm.
 
 ### Credits
 
