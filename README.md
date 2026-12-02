@@ -14,7 +14,7 @@ If you want to change the theme:
 
 * make changes to the repo, including bumping the version
 * push changes to main
-* publish a GitHub release with a tag pointing to the version commit; the Publish to NPM workflow publishes the theme using the repository's `NPM_TOKEN` secret
+* publish a GitHub release with a tag pointing to the version commit
 * submit a support ticket with nodebb telling them the theme version we want to upgrade to
 * wait a few days
 
