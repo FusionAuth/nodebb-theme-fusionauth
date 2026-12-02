@@ -2,6 +2,8 @@
 
 This is the theme for the FusionAuth community forums: https://fusionauth.io/community/forum/
 
+Version 3 of the theme targets NodeBB 4.16 and later 4.x releases. Use version 2 for NodeBB 3.x.
+
 ## Theme update
 
 The theme is here: https://github.com/FusionAuth/nodebb-theme-fusionauth/
@@ -25,4 +27,3 @@ package, and the package version must not already exist on npm.
 ### Credits
 
 Material theme by [pichalite](https://github.com/pichalite).
-

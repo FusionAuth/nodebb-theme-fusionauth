@@ -2,7 +2,7 @@
   "name": "nodebb-theme-fusionauth",
   "version": "3.0.1",
   "nbbpm": {
-    "compatibility": "^3.5.0"
+    "compatibility": "^4.16.0"
   },
   "description": "The FusionAuth forum theme",
   "repository": {
